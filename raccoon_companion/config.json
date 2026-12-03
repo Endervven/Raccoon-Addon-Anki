@@ -1,0 +1,63 @@
+{
+    "enabled": true,
+    "language": "de",
+    "position_mode": "bottom_right",
+    "offset_x": 20,
+    "offset_y": 20,
+    "size": 132,
+    "opacity": 1.0,
+    "show_speech_bubbles": true,
+    "react_to_reviews": true,
+    "enable_dragging": true,
+    "enable_wandering": true,
+    "sleep_after_seconds": 90,
+    "profile": {
+        "username": "Lern-Waschbär",
+        "bio": "Jeden Tag ein paar Karten!"
+    },
+    "ui_redesign": {
+        "enabled": true,
+        "theme": "auto",
+        "show_sidebar": true,
+        "replace_topbar": true,
+        "sidebar_collapsed": false,
+        "show_deck_dashboard": true,
+        "deck_view_mode": "grid",
+        "modern_cards": true,
+        "pill_buttons": true,
+        "focus_mode": false,
+        "card_radius": 18,
+        "bento_order": [
+            "goal_ring",
+            "heatmap",
+            "companion_lounge",
+            "decks",
+            "weekly_chart"
+        ],
+        "hidden_widgets": []
+    },
+    "hud": {
+        "enabled": true,
+        "daily_goal": 50,
+        "pomodoro_focus_min": 25,
+        "pomodoro_break_min": 5
+    },
+    "companion": {
+        "accessory": "glasses",
+        "unlocked_accessories": [
+            "none",
+            "glasses",
+            "flower"
+        ],
+        "xp": 0,
+        "level": 1,
+        "acorns": 15
+    },
+    "stats": {
+        "pets": 0,
+        "treats": 0,
+        "cards_celebrated": 0,
+        "pomodoros_completed": 0,
+        "daily_history": {}
+    }
+}
