@@ -1,26 +1,26 @@
-# Waschbär Study Studio & Onigiri-Style UI (Anki Add-on) 🦝✨
+# Raccoon Study Studio & Onigiri-Style UI (Anki Add-on) 🦝✨
 
-Ein komplettes **Onigiri-inspiriertes Bento-UI-Redesign für Anki** mit frei anordenbaren Custom-Boxen, linker Navigations-Seitenleiste, 12-Wochen-Heatmap, Custom-Stapelkarten und einem süßen, animierten **Waschbär-Lernbegleiter**!
+A complete **Onigiri-inspired Bento UI redesign for Anki** featuring freely rearrangeable custom boxes, a left navigation sidebar, a 12-week heatmap, custom deck cards, and a cute, animated **raccoon study companion**!
 
 ## Highlights
 
-### 1. Onigiri-Style UI & Custom Bento-Boxen
-- **Linke einklappbare Seitenleiste**: Profil-Karte (eigener Name, Motto, Avatar, Level, XP-Leiste, Eicheln) + Direkt-Navigation (*Stapel*, *Hinzufügen*, *Durchsuchen*, *Statistiken*, *Sync*, *Studio Hub*, *Fokus-Modus*).
-- **Frei umordenbares Bento-Dashboard (Drag & Drop am `⋮⋮`-Griff)**:
-  - **Tagesziel & Serie**: Animierter SVG-Fortschrittsring + Stat-Chips.
-  - **12-Wochen Aktivitäts-Heatmap**: GitHub-ähnliche 84-Tage-Übersicht.
-  - **Waschbär Lounge**: Live-Status, Pomodoro-Steuerung, Streicheln, Füttern & Pfötchenwaschen.
-  - **Custom Stapel-Box**: Verwandelt Ankis Tabelle in moderne **Stapel-Kacheln oder Listen** mit Suchfilter, Unterstapel-Einrückung, farbigen Pill-Zählern (*Neu / Lernen / Fällig*), „Lernen ▶“-Button und Zahnrad-Menü.
-  - **7-Tage Lernverlauf**: Balkendiagramm der letzten Woche.
-- **6 kuratierte Themes** (+ `Automatisch`): *Waschbär Nacht*, *Warmes Papier*, *Mitternachts-Studio*, *Matcha & Wald*, *Catppuccin Mocha* und *Nordic Frost* + einstellbare Box-Abrundung.
-- **Fokus- / Zen-Modus (`Strg+Umschalt+Z`)** & **Studio Hub (`Strg+Umschalt+W`)**.
+### 1. Onigiri-Style UI & Custom Bento Boxes
+- **Collapsible Left Sidebar**: Profile card (custom name, motto, avatar, level, XP bar, acorns) + direct navigation (*Decks*, *Add*, *Browse*, *Stats*, *Sync*, *Studio Hub*, *Focus Mode*).
+- **Freely Rearrangeable Bento Dashboard (Drag & Drop via the `⋮⋮` handle)**:
+  - **Daily Goal & Streak**: Animated SVG progress ring + stat chips.
+  - **12-Week Activity Heatmap**: GitHub-style 84-day overview.
+  - **Raccoon Lounge**: Live status, Pomodoro controls, petting, feeding & paw washing.
+  - **Custom Deck Box**: Transforms Anki's default table into modern **deck cards or lists** with search filter, subdeck indentation, colored pill counters (*New / Learn / Due*), "Study ▶" button, and gear menu.
+  - **7-Day Study History**: Bar chart of the past week.
+- **6 Curated Themes** (+ `Auto`): *Raccoon Night*, *Warm Paper*, *Midnight Studio*, *Matcha & Forest*, *Catppuccin Mocha*, and *Nordic Frost* + customizable box border radius.
+- **Focus / Zen Mode (`Ctrl+Shift+Z`)** & **Studio Hub (`Ctrl+Shift+W`)**.
 
-### 2. Waschbär Companion & Gamification
-- **Animierter Vektor-Waschbär (~30 FPS)**: Blinzelt, zuckt mit den Ohren, wedelt mit dem Ringelschwanz, wäscht sich die Pfötchen, lernt mit kleiner Karteikarte oder schläft ein.
-- **XP, Level, Eichel-Münzen (🌰), Kleiderschrank & Gourmet-Snacks**: Schalte *Kuschelschal*, *Fokus-Kopfhörer* oder *Doktorhut* frei und füttere *Matcha-Kuchen*, *Ramen* oder *Goldbeeren*.
-- **Schwebende Study-HUD-Leiste**: Tagesziel-Balken und Pomodoro-Timer direkt im Fenster.
+### 2. Raccoon Companion & Gamification
+- **Animated Vector Raccoon (~30 FPS)**: Blinks, twitches its ears, wags its ringed tail, washes its paws, studies with a tiny flashcard, or falls asleep.
+- **XP, Levels, Acorn Coins (🌰), Wardrobe & Gourmet Snacks**: Unlock a *Cozy Scarf*, *Focus Headphones*, or *Graduation Cap*, and feed it *Matcha Cake*, *Ramen*, or *Golden Berries*.
+- **Floating Study HUD Bar**: Daily goal progress bar and Pomodoro timer right in your window.
 
 ## Installation
 
-1. In Anki **Extras → Erweiterungen → Aus Datei installieren…** wählen und `raccoon_companion.ankiaddon` öffnen (oder doppelklicken).
-2. Anki neu starten.
+1. In Anki, select **Tools → Add-ons → Install from file…** and open `raccoon_companion.ankiaddon` (or double-click the file).
+2. Restart Anki.
